@@ -1,17 +1,17 @@
 {
   "name": "packages-smoke",
-  "version": "12.0.0",
+  "version": "13.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
+    "start": "node init && ng serve",
+    "build": "node init && ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e",
-    "dev:ssr": "ng run packages-smoke:serve-ssr",
+    "dev:ssr": "node init && ng run packages-smoke:serve-ssr",
     "serve:ssr": "node dist/packages-smoke/server/main.js",
-    "build:ssr": "ng build --configuration=production && ng run packages-smoke:server:production",
+    "build:ssr": "node init && ng build --configuration=production && ng run packages-smoke:server:production",
     "prerender": "ng run packages-smoke:prerender"
   },
   "private": true,
